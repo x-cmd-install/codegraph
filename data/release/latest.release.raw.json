@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 59998893,
       "digest": "sha256:76ed0835ec605ee7c3542325c33af358e53f75db9280eae1eea6636f62f7542e",
-      "download_count": 4038,
+      "download_count": 4617,
       "created_at": "2026-11-30T15:13:11Z",
       "updated_at": "2026-11-30T15:13:15Z",
       "browser_download_url": "https://github.com/colbymchenry/codegraph/releases/download/v1.6.7/codegraph-darwin-arm64.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 61239860,
       "digest": "sha256:7948dfea4a74d63bfb68c700091de89dbd372e76c47ba9ce56fecb021afa430e",
-      "download_count": 355,
+      "download_count": 397,
       "created_at": "2026-11-30T15:13:11Z",
       "updated_at": "2026-11-30T15:13:15Z",
       "browser_download_url": "https://github.com/colbymchenry/codegraph/releases/download/v1.6.7/codegraph-darwin-x64.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 64799670,
       "digest": "sha256:bc1628a1c1aed58db08976fcbf7f297c9a166b6a112c09ca08c588549c4e4dec",
-      "download_count": 1120,
+      "download_count": 1286,
       "created_at": "2026-11-30T15:13:11Z",
       "updated_at": "2026-11-30T15:13:15Z",
       "browser_download_url": "https://github.com/colbymchenry/codegraph/releases/download/v1.6.7/codegraph-linux-arm64.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 65245706,
       "digest": "sha256:55910bef8053997c5ffd0224e87d6543a498f0ad7ac320458fb33df662217a16",
-      "download_count": 10765,
+      "download_count": 11846,
       "created_at": "2026-11-30T15:13:11Z",
       "updated_at": "2026-11-30T15:13:15Z",
       "browser_download_url": "https://github.com/colbymchenry/codegraph/releases/download/v1.6.7/codegraph-linux-x64.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 51781124,
       "digest": "sha256:dedf14412c1c19827bbc75391c2f1f522410b9bab4596d2139c5a94b1f11e68f",
-      "download_count": 159,
+      "download_count": 170,
       "created_at": "2026-11-30T15:13:11Z",
       "updated_at": "2026-11-30T15:13:14Z",
       "browser_download_url": "https://github.com/colbymchenry/codegraph/releases/download/v1.6.7/codegraph-win32-arm64.zip"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 56032608,
       "digest": "sha256:b2c7c9d71ecb7616103f50b9592e15cbc21877667d3c4f530a48ed354060ad2c",
-      "download_count": 6781,
+      "download_count": 7660,
       "created_at": "2026-11-30T15:13:14Z",
       "updated_at": "2026-11-30T15:13:16Z",
       "browser_download_url": "https://github.com/colbymchenry/codegraph/releases/download/v1.6.7/codegraph-win32-x64.zip"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 560,
       "digest": "sha256:2b401007ae65f8e79592bd42ec23207ff703fe3195cabe317923e111bf90f99d",
-      "download_count": 2023,
+      "download_count": 2328,
       "created_at": "2026-11-30T15:13:15Z",
       "updated_at": "2026-11-30T15:13:15Z",
       "browser_download_url": "https://github.com/colbymchenry/codegraph/releases/download/v1.6.7/SHA256SUMS"
