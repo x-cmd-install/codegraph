@@ -14,15 +14,15 @@ x install codegraph
 
 ## Code insight
 
-Total: **7,815,770** lines of code across **1826** files in the top 5 languages.
+Total: **7,891,969** lines of code across **1869** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | C | 7,209,261 | 1,665 | 933 | 37 |
-| TypeScript | 428,973 | 95,706 | 37,846 | 1529 |
-| Rust | 98,921 | 3,915 | 5,532 | 132 |
-| Json | 30,888 | 0 | 0 | 31 |
-| JavaScript | 17,265 | 3,353 | 1,119 | 97 |
+| TypeScript | 436,744 | 96,639 | 38,252 | 1537 |
+| Rust | 112,603 | 4,265 | 6,316 | 146 |
+| Json | 79,999 | 0 | 0 | 33 |
+| JavaScript | 22,900 | 4,097 | 1,357 | 116 |
 
 ## Source
 
@@ -33,27 +33,27 @@ Total: **7,815,770** lines of code across **1826** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.6.7` (2026-11-30)
-- **Last commit**: 2026-12-11
+- **Last commit**: 2026-12-12
 - **Assets in release**: 7
 
 ## Popularity
 
-- **Stars**: 80,066 · **Forks**: 5,353 · **Open issues**: 1,133 · **Contributors**: 80
+- **Stars**: 80,102 · **Forks**: 5,357 · **Open issues**: 1,136 · **Contributors**: 80
 
 ## Totals (cumulative)
 
-- **Releases**: 38 · **Merged PRs**: 1596 · **Open PRs**: 158 · **Closed issues**: 944 · **Open issues**: 189 · **Commits**: 2143
+- **Releases**: 38 · **Merged PRs**: 1605 · **Open PRs**: 161 · **Closed issues**: 944 · **Open issues**: 192 · **Commits**: 2152
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 5 | 247 | 95 | 54 | 65 | 266 |
-| last60d | 2026-10-12 | 5 | 665 | 143 | 195 | 78 | 685 |
-| 90d | 2026-09-12 | 7 | 1054 | 150 | 295 | 93 | 1097 |
-| last180d | 2026-06-14 | 21 | 1348 | 157 | 616 | 173 | 1586 |
-| 360d | 2025-12-16 | 38 | 1596 | 158 | 944 | 189 | 2054 |
-| last720d | 2024-12-21 | 38 | 1596 | 158 | 944 | 189 | 2143 |
+| 30d | 2026-11-12 | 5 | 256 | 98 | 51 | 68 | 275 |
+| last60d | 2026-10-13 | 5 | 663 | 145 | 191 | 80 | 694 |
+| 90d | 2026-09-13 | 7 | 1063 | 153 | 294 | 96 | 1106 |
+| last180d | 2026-06-15 | 21 | 1351 | 160 | 613 | 176 | 1595 |
+| 360d | 2025-12-17 | 38 | 1605 | 161 | 944 | 192 | 2063 |
+| last720d | 2024-12-22 | 38 | 1605 | 161 | 944 | 192 | 2152 |
 
 ## Release assets
 
@@ -76,4 +76,4 @@ Install metadata for codegraph lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T16:45:29Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T16:23:41Z._
