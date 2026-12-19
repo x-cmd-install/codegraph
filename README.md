@@ -38,7 +38,7 @@ Total: **7,908,639** lines of code across **1899** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 80,393 · **Forks**: 5,368 · **Open issues**: 1,140 · **Contributors**: 80
+- **Stars**: 80,431 · **Forks**: 5,371 · **Open issues**: 1,140 · **Contributors**: 80
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **7,908,639** lines of code across **1899** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 4 | 178 | 102 | 35 | 69 | 190 |
-| last60d | 2026-10-19 | 5 | 580 | 156 | 160 | 83 | 572 |
-| 90d | 2026-09-19 | 7 | 1061 | 164 | 284 | 96 | 1093 |
-| last180d | 2026-06-21 | 21 | 1351 | 173 | 595 | 178 | 1556 |
-| 360d | 2025-12-23 | 38 | 1612 | 174 | 944 | 196 | 2070 |
-| last720d | 2024-12-28 | 38 | 1612 | 174 | 944 | 196 | 2159 |
+| 30d | 2026-11-19 | 4 | 174 | 98 | 31 | 69 | 190 |
+| last60d | 2026-10-20 | 5 | 552 | 156 | 160 | 83 | 572 |
+| 90d | 2026-09-20 | 7 | 1061 | 164 | 280 | 96 | 1093 |
+| last180d | 2026-06-22 | 21 | 1341 | 173 | 591 | 178 | 1556 |
+| 360d | 2025-12-24 | 38 | 1612 | 174 | 944 | 196 | 2070 |
+| last720d | 2024-12-29 | 38 | 1612 | 174 | 944 | 196 | 2159 |
 
 ## Release assets
 
@@ -76,4 +76,4 @@ Install metadata for codegraph lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T06:19:44Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T05:45:42Z._
