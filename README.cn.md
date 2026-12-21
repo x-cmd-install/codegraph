@@ -38,22 +38,22 @@ x install codegraph
 
 ## 流行度
 
-- **Star**: 80,497 · **Fork**: 5,372 · **开放 issue**: 1,141 · **贡献者**: 80
+- **Star**: 80,586 · **Fork**: 5,378 · **开放 issue**: 1,144 · **贡献者**: 80
 
 ## 累计统计
 
-- **发布数**: 38 · **已合并 PR**: 1612 · **开放 PR**: 177 · **已关闭 issue**: 944 · **开放 issue**: 197 · **提交数**: 2159
+- **发布数**: 38 · **已合并 PR**: 1612 · **开放 PR**: 178 · **已关闭 issue**: 944 · **开放 issue**: 200 · **提交数**: 2159
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 4 | 169 | 98 | 26 | 70 | 190 |
-| last60d | 2026-10-21 | 5 | 515 | 158 | 157 | 84 | 572 |
-| 90d | 2026-09-21 | 7 | 1061 | 167 | 279 | 97 | 1093 |
-| last180d | 2026-06-23 | 21 | 1339 | 176 | 586 | 178 | 1556 |
-| 360d | 2025-12-25 | 38 | 1612 | 177 | 944 | 197 | 2070 |
-| last720d | 2024-12-30 | 38 | 1612 | 177 | 944 | 197 | 2159 |
+| 30d | 2026-11-21 | 3 | 168 | 96 | 18 | 71 | 164 |
+| last60d | 2026-10-22 | 5 | 472 | 156 | 154 | 87 | 423 |
+| 90d | 2026-09-22 | 7 | 1060 | 167 | 279 | 100 | 1022 |
+| last180d | 2026-06-24 | 20 | 1336 | 177 | 581 | 178 | 1510 |
+| 360d | 2025-12-26 | 38 | 1612 | 178 | 944 | 200 | 2070 |
+| last720d | 2024-12-31 | 38 | 1612 | 178 | 944 | 200 | 2159 |
 
 ## Release 资产
 
@@ -67,14 +67,6 @@ x install codegraph
 | [codegraph-win32-x64.zip](https://github.com/colbymchenry/codegraph/releases/download/v1.6.7/codegraph-win32-x64.zip) | 53.4 MiB | `native/win/x64` |
 | [SHA256SUMS](https://github.com/colbymchenry/codegraph/releases/download/v1.6.7/SHA256SUMS) | 560 B | `other` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/codegraph) 上共有 **6** 个发行版报告此项目。**5** 个 ✅ 已是最新上游版本，**1** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Nix unstable | `1.6.7` | ✅ latest |
-
 ## 改进这些数据
 
 codegraph 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `codegraph` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -84,4 +76,4 @@ codegraph 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261220.yml` · 2026-12-20T05:37:35Z._
+_数据快照: `data/card/261221.yml` · 2026-12-21T06:21:54Z._

@@ -38,22 +38,22 @@ Total: **7,908,639** lines of code across **1899** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 80,497 · **Forks**: 5,372 · **Open issues**: 1,141 · **Contributors**: 80
+- **Stars**: 80,586 · **Forks**: 5,378 · **Open issues**: 1,144 · **Contributors**: 80
 
 ## Totals (cumulative)
 
-- **Releases**: 38 · **Merged PRs**: 1612 · **Open PRs**: 177 · **Closed issues**: 944 · **Open issues**: 197 · **Commits**: 2159
+- **Releases**: 38 · **Merged PRs**: 1612 · **Open PRs**: 178 · **Closed issues**: 944 · **Open issues**: 200 · **Commits**: 2159
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 4 | 169 | 98 | 26 | 70 | 190 |
-| last60d | 2026-10-21 | 5 | 515 | 158 | 157 | 84 | 572 |
-| 90d | 2026-09-21 | 7 | 1061 | 167 | 279 | 97 | 1093 |
-| last180d | 2026-06-23 | 21 | 1339 | 176 | 586 | 178 | 1556 |
-| 360d | 2025-12-25 | 38 | 1612 | 177 | 944 | 197 | 2070 |
-| last720d | 2024-12-30 | 38 | 1612 | 177 | 944 | 197 | 2159 |
+| 30d | 2026-11-21 | 3 | 168 | 96 | 18 | 71 | 164 |
+| last60d | 2026-10-22 | 5 | 472 | 156 | 154 | 87 | 423 |
+| 90d | 2026-09-22 | 7 | 1060 | 167 | 279 | 100 | 1022 |
+| last180d | 2026-06-24 | 20 | 1336 | 177 | 581 | 178 | 1510 |
+| 360d | 2025-12-26 | 38 | 1612 | 178 | 944 | 200 | 2070 |
+| last720d | 2024-12-31 | 38 | 1612 | 178 | 944 | 200 | 2159 |
 
 ## Release assets
 
@@ -67,14 +67,6 @@ Total: **7,908,639** lines of code across **1899** files in the top 5 languages.
 | [codegraph-win32-x64.zip](https://github.com/colbymchenry/codegraph/releases/download/v1.6.7/codegraph-win32-x64.zip) | 53.4 MiB | `native/win/x64` |
 | [SHA256SUMS](https://github.com/colbymchenry/codegraph/releases/download/v1.6.7/SHA256SUMS) | 560 B | `other` |
 
-## Distribution status
-
-Reported by **6** distros on [repology.org](https://repology.org/project/codegraph). **5** are ✅ on the latest upstream release, **1** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Nix unstable | `1.6.7` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for codegraph lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `codegraph` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -84,4 +76,4 @@ Install metadata for codegraph lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:37:34Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T06:21:53Z._
