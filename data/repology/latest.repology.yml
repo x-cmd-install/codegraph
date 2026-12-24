@@ -61,3 +61,15 @@
     - MIT
   categories:
     - extra/tool
+- repo: vaur
+  srcname: codegraph-bin
+  binname: codegraph-bin
+  visiblename: codegraph-bin
+  version: 1.6.7
+  origversion: 1.6.7-1
+  status: newest
+  summary: Pre-indexed code knowledge graph for AI coding assistants — fewer tokens, fewer tool calls, 100% local
+  maintainers:
+    - lapsus@aur
+  licenses:
+    - MIT
