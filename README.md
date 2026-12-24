@@ -38,22 +38,22 @@ Total: **7,908,639** lines of code across **1899** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 80,917 · **Forks**: 5,397 · **Open issues**: 1,149 · **Contributors**: 80
+- **Stars**: 80,997 · **Forks**: 5,406 · **Open issues**: 1,157 · **Contributors**: 80
 
 ## Totals (cumulative)
 
-- **Releases**: 38 · **Merged PRs**: 1612 · **Open PRs**: 189 · **Closed issues**: 944 · **Open issues**: 205 · **Commits**: 2159
+- **Releases**: 38 · **Merged PRs**: 1612 · **Open PRs**: 201 · **Closed issues**: 944 · **Open issues**: 213 · **Commits**: 2159
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 3 | 153 | 104 | 11 | 76 | 164 |
-| last60d | 2026-10-24 | 5 | 428 | 166 | 149 | 91 | 423 |
-| 90d | 2026-09-24 | 7 | 1055 | 176 | 278 | 103 | 1022 |
-| last180d | 2026-06-26 | 19 | 1333 | 188 | 572 | 180 | 1510 |
-| 360d | 2025-12-28 | 38 | 1612 | 189 | 944 | 205 | 2070 |
-| last720d | 2025-01-02 | 38 | 1612 | 189 | 944 | 205 | 2159 |
+| 30d | 2026-11-24 | 3 | 153 | 115 | 9 | 83 | 164 |
+| last60d | 2026-10-25 | 5 | 428 | 178 | 143 | 99 | 423 |
+| 90d | 2026-09-25 | 7 | 1054 | 188 | 277 | 109 | 1022 |
+| last180d | 2026-06-27 | 19 | 1325 | 200 | 567 | 186 | 1510 |
+| 360d | 2025-12-29 | 38 | 1612 | 201 | 944 | 213 | 2070 |
+| last720d | 2025-01-03 | 38 | 1612 | 201 | 944 | 213 | 2159 |
 
 ## Release assets
 
@@ -69,7 +69,7 @@ Total: **7,908,639** lines of code across **1899** files in the top 5 languages.
 
 ## Distribution status
 
-Reported by **6** distros on [repology.org](https://repology.org/project/codegraph). **5** are ✅ on the latest upstream release, **1** are ⚠️ on an older version.
+Reported by **7** distros on [repology.org](https://repology.org/project/codegraph). **6** are ✅ on the latest upstream release, **1** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
@@ -84,4 +84,4 @@ Install metadata for codegraph lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:57:01Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T07:01:44Z._
